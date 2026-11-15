@@ -1,0 +1,113 @@
+TERMS OF USE
+Pirkoo
+
+The terms for using Pirkoo (On-board Diagnostics Scanner for WooCommerce): the app at app.pirkoo.com and the WooCommerce plugin that connects stores to it, by tvarkom.
+
+Last updated: 15 November 2026 (version 0.4)
+
+Who we are
+----------
+
+Pirkoo is provided by MB TVARKOM SOFTWARE ("tvarkom", "we", "us"), a small partnership (mažoji bendrija) registered in Lithuania under company code 308171668, registered office Gedimino g. 22A-14, 44319 Kaunas, Lithuania. Contact and help: support@pirkoo.com; for privacy questions, privacy@pirkoo.com.
+
+By creating an account on app.pirkoo.com, or by connecting a store with the Pirkoo plugin, you agree to these terms. If you use Pirkoo for a business, you confirm you may accept them on its behalf; the business is then the customer.
+
+What Pirkoo does
+----------------
+
+For the WooCommerce stores your company connects, Pirkoo:
+
+* scans them, when someone in the company asks and once a day, and shows a health score, the checks that cost points, the measurements, the store's profile and how the score changes over time;
+
+* copies the store's orders, refunds, customers, products and coupons of the last 12 months, once a day, and shows them to the company's people;
+
+* shows the store's WordPress version, plugins and themes with their updates, its PHP errors of the last 7 days and the known vulnerabilities of what is installed, and updates a plugin, a theme or WordPress when an Owner or Admin asks for it;
+
+* checks every 5 minutes that the store answers and emails the company's Owners and Admins when it doesn't and when it's back, tests its home page's performance once a day, and looks for broken links once a week.
+
+Our scanner and monitors load your store's public pages like a visitor would. The plugin sends data it reads on your store's server, including the store's business context, a profile of one checkout page load and the records above. What is collected, why, who else processes it and how long it's kept is described in our Privacy Policy (https://pirkoo.com/privacy/, also shipped with the plugin), which is part of how the service works.
+
+On your store, the plugin keeps its own settings, a small table of daily shop totals and short-lived working values, and for the checkout profile it uses a temporary cart that is never saved. It changes nothing else, except that it updates a plugin, a theme or WordPress when an Owner or Admin of your company starts that update in the app. Uninstalling the plugin removes what it kept.
+
+Results describe your store at the moment of each scan or check, and can vary with traffic, hosting and caching.
+
+Accounts and companies
+----------------------
+
+* You log in with your email address; keep access to it private, because it's how you get in.
+
+* A company holds stores and has people with roles: Owners manage everything, including deleting the company; Admins manage stores and people (except Owners) and start updates; Members see the company's pages and run scans; Viewers see the company's pages. The company's Owners are responsible for who they invite and the roles they give: everyone in the company sees its stores' data, including the shoppers' data in the store records.
+
+* A store is connected to one company at a time. Connecting it to another company ends the first connection; the first company keeps what it had, and keeps seeing the store's scan results, until it removes the store.
+
+* You may connect only stores you own or are authorized to manage, and you're responsible for having the right to send us the store's data described in the Privacy Policy. For the shoppers' data in the store records, the store is the data controller and we act on its behalf, as the Privacy Policy describes; ask privacy@pirkoo.com for a data processing agreement.
+
+Price and access
+----------------
+
+* Pirkoo is free of charge for now, and offered to a limited number of companies while we finish it. We don't sell plans yet and take no payment.
+
+* The first company a person creates can use everything for 14 days, starting when the company is created, with up to 10 stores. After that, unless we've agreed with you to go on (write to support@pirkoo.com), the company is read-only: its pages and history stay available, but for its stores no scans run, the daily copies and the uptime, performance and broken-link checks stop, updates can't be started from the app, and no stores can be added. Further companies the same person creates start read-only. Nothing is deleted because of it; the retention periods in the Privacy Policy keep running.
+
+* We plan to offer paid plans later. Before anything is charged, we'll publish new terms with the prices and conditions and tell each company's Owners by email at least 30 days ahead. Nothing will be charged to you without your agreement to those terms.
+
+Limits and acceptable use
+-------------------------
+
+* A store can't be scanned while a scan of it is running, nor within 10 minutes after one finishes, and at most 30 times a day. A person can send at most 5 invitations a day, and a company 30.
+
+* Don't use Pirkoo to scan or monitor stores you don't control, to get around its limits (for example with several accounts or companies for the same stores), to overload our systems or other websites, or to resell Pirkoo without our written agreement.
+
+Results and updates
+-------------------
+
+Results are information to help you decide what to improve. They aren't a guarantee of any result, and you decide which changes to make. The fixes and plugins Pirkoo suggests are suggestions, not instructions.
+
+An update you start from the app runs on your store the way WordPress's own Dashboard → Updates does, and can break a store just as that can. Back up your store before updating or making changes, and test them on a staging copy where possible.
+
+Availability and changes
+------------------------
+
+We work to keep Pirkoo available, but we don't promise it will be uninterrupted or error-free; uptime alerts and other notices can be late or missed, so don't rely on Pirkoo as your only monitoring.
+
+We may change or discontinue features. If we discontinue Pirkoo, we'll tell the companies' Owners by email at least 30 days before.
+
+Suspension and ending
+---------------------
+
+* You can stop using Pirkoo at any time: disconnect or remove your stores, delete the company (Owners) or delete your account. Deleting a company deletes its data, as the next section describes.
+
+* If a company, a store or an account breaks these terms, we may suspend scans, the store or the account, or end access. We'll tell the company's Owners by email what we did and why, before or as soon as we do it, unless the law or the security of the service prevents it; they can answer at support@pirkoo.com, and we'll look at it again.
+
+* For a reason other than a breach, we'll give the company's Owners at least 30 days' notice before ending its access.
+
+Your data when access is paused or a company ends
+-------------------------------------------------
+
+How we handle personal data is described in our Privacy Policy (https://pirkoo.com/privacy/). In short:
+
+* A read-only company keeps its pages and history; nothing is deleted for that reason. The usual retention periods keep running (for example, orders leave our copy 12 months after they were placed, and scan results 12 months after each scan).
+
+* Removing a store deletes its data from the company; deleting the company deletes all of them. What was deleted can remain in our provider's database snapshots for up to 5 days.
+
+* The app has no export of its own. Before deleting a store or a company, ask privacy@pirkoo.com if you need a copy of your data; your rights under data protection law are in the Privacy Policy. Your store's own data stays on your store: Pirkoo holds a copy, never the original.
+
+Liability
+---------
+
+Pirkoo is provided free of charge and as it is. To the extent the law allows, we aren't liable for indirect or consequential losses such as lost profit or lost data. Nothing in these terms limits liability that can't be limited by law, or rights you have as a consumer.
+
+Changes to these terms
+----------------------
+
+We may update these terms. We'll change the date at the top, publish the new version and, for changes that affect how you use Pirkoo, tell the companies' Owners by email at least 30 days before they take effect.
+
+Governing law
+-------------
+
+These terms are governed by the law of the Republic of Lithuania. Disputes go to the courts of Lithuania, unless you're a consumer and the law of your country gives you the right to bring them where you live.
+
+Contact
+-------
+
+Questions about these terms: support@pirkoo.com.
