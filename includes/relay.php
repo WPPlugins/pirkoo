@@ -237,6 +237,8 @@ function pirkoo_relay_run( array $task ) {
 		'/install'     => 'pirkoo_rest_install',
 		'/disconnect'  => 'pirkoo_rest_disconnect',
 		'/white-label' => 'pirkoo_rest_white_label',
+		'/content'     => 'pirkoo_rest_content',
+		'/menus'       => 'pirkoo_rest_menus',
 	);
 	$route  = isset( $task['route'] ) && is_string( $task['route'] ) ? $task['route'] : '';
 	if ( ! isset( $routes[ $route ] ) ) {

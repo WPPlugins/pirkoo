@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Pirkoo
  * Description:       Manage, monitor and report on all your WooCommerce stores from one dashboard, with your team.
- * Version:           0.10.1
+ * Version:           0.11.0
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
@@ -21,7 +21,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'PIRKOO_VERSION', '0.10.1' );
+define( 'PIRKOO_VERSION', '0.11.0' );
 define( 'PIRKOO_FILE', __FILE__ );
 define( 'PIRKOO_OPTION', 'pirkoo' );
 define( 'PIRKOO_LOCK', 'pirkoo_scan_lock' );
@@ -37,6 +37,8 @@ require_once __DIR__ . '/includes/white-label.php';
 require_once __DIR__ . '/includes/relay.php';
 require_once __DIR__ . '/includes/sync.php';
 require_once __DIR__ . '/includes/manage.php';
+require_once __DIR__ . '/includes/content.php';
+require_once __DIR__ . '/includes/menus.php';
 require_once __DIR__ . '/includes/business.php';
 require_once __DIR__ . '/includes/funnel.php';
 require_once __DIR__ . '/includes/metrics.php';
@@ -78,6 +80,11 @@ add_filter( 'cron_schedules', 'pirkoo_relay_schedules' );
 add_action( PIRKOO_RELAY_HOOK, 'pirkoo_relay_collect' );
 add_action( 'admin_init', 'pirkoo_relay_schedule' );
 register_deactivation_hook( __FILE__, 'pirkoo_relay_deactivate' );
+
+// Content slots (includes/content.php): the [pirkoo_slot] shortcode and, with Elementor Pro, the
+// "Pirkoo slot" dynamic tags; the app changes them through POST /pirkoo/v1/content.
+add_shortcode( 'pirkoo_slot', 'pirkoo_slot_shortcode' );
+add_action( 'elementor/dynamic_tags/register', 'pirkoo_register_elementor_tags' );
 
 add_action( 'admin_notices', 'pirkoo_admin_notices' );
 add_action( 'admin_init', 'pirkoo_privacy_policy_content' );

@@ -4,7 +4,7 @@ Tags: woocommerce, multi-store, monitoring, reports, uptime
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.10.1
+Stable tag: 0.11.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -118,6 +118,10 @@ Once connected, app.pirkoo.com sends requests signed with a secret shared only w
 
 **White label** (from 0.7): app.pirkoo.com also sends the name, description, author, author address and logo address your company set for the plugin, or that it should be hidden, and the plugin shows itself that way on the Plugins screen and Dashboard → Updates. From 0.8, when your company uses the app on its own domain, it also sends that domain's address, and the plugin's Open link on the Plugins screen points there. Nothing is sent back. Disconnecting removes it.
 
+**Content slots** (from 0.11): when the agency sets up content editing in Pirkoo, the plugin can change the content slots (the `[pirkoo_slot]` shortcode and the Elementor Pro "Pirkoo slot" tag) the agency chose, and adds uploaded images to the media library. It changes nothing else on the site, and never deletes an image. app.pirkoo.com sends the slot's new text, or the image with its alt text; the plugin answers the slots' names, texts and images' addresses. Uninstalling removes the slots but keeps the images in the media library.
+
+**Menus** (from 0.11): when the agency's team or client changes a menu in Pirkoo, the plugin changes the site's classic WordPress menus (Appearance → Menus): their items' titles, order and nesting, removing items, and adding links to existing pages, products, product categories or a web address. It never creates or changes pages. app.pirkoo.com sends the menu's items; the plugin answers the menus' names, items, where they're shown, and the titles and addresses of pages, products and categories found by a search.
+
 In relay mode (only for a store whose firewall blocks Pirkoo, and only if an administrator accepts it), the plugin fetches the same requests from app.pirkoo.com and sends back the same answers, every 5 minutes.
 
 Without the plugin, app.pirkoo.com checks your home page every 5 minutes, reads up to 200 of your public pages once a week for broken links, and once a day sends only your home page's address to Google PageSpeed Insights (terms: https://developers.google.com/terms, privacy: https://policies.google.com/privacy). Vulnerabilities come from Wordfence Intelligence's public list (https://www.wordfence.com/threat-intel/); nothing about your store is sent to Wordfence.
@@ -167,6 +171,11 @@ The Connect and Disconnect links are built with WordPress's own admin address (`
 Pirkoo is made by tvarkom (MB TVARKOM SOFTWARE, Lithuania), which builds diagnostic tools for WooCommerce stores. Contact: support@pirkoo.com.
 
 == Changelog ==
+
+= 0.11.0 =
+* Content editing: when the agency sets up content slots in Pirkoo, the `[pirkoo_slot]` shortcode and the Elementor Pro "Pirkoo slot" tag show a text or image that the agency's team, or the clients it allows, change from app.pirkoo.com, with the last 50 changes kept so a change can be undone. Uploaded images are added to the media library and never deleted.
+* Menus: the agency's team, or the clients it allows, can change the site's classic WordPress menus (Appearance → Menus) from app.pirkoo.com: rename, reorder, nest and remove items, and add links to pages, products, product categories or a web address.
+* The Terms of Use (version 0.4.8) and the Privacy Policy shipped with the plugin describe content editing: what changes on the store, who is responsible for what is published, and that the slots' history keeps the last 50 changes.
 
 = 0.10.1 =
 * The Terms of Use (version 0.4.7) and the Privacy Policy shipped with the plugin describe the 14-day free trial instead of the former free plan, no longer offer the 60-day money-back guarantee (companies whose plan started before 29 November 2026 keep it), and say that the stores of a trial that ends without a card, or is cancelled before its first payment, are deleted 30 days later, after an email to the Owners. No change in what the plugin does.
