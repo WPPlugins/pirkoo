@@ -3,7 +3,7 @@ Pirkoo
 
 What personal data Pirkoo handles (the app at app.pirkoo.com, the WooCommerce plugin that connects your store to it, and the website pirkoo.com), why, who processes it for us and how long we keep it. Pirkoo is made by tvarkom.
 
-Last updated: 30 November 2026
+Last updated: 1 December 2026
 
 Who we are
 ----------
@@ -19,7 +19,7 @@ Your Pirkoo account
 
 * Logging in: you log in to app.pirkoo.com with your email address. We email you a 6-digit login code, which works for 10 minutes and for 5 tries, and keep the address, the time, your IP address and a one-way hash of the code (never the code itself) with the request, to check the code and to limit how many codes can be asked for. When you enter the right code, we create your account if you don't have one (your email address, when you joined and last logged in, and the language you use the app in: English or Brazilian Portuguese, taken from your browser at your first login and changed in the account menu) and a session, kept in one cookie (below). The app and its emails to you are in that language.
 
-* Companies: an account belongs to companies, and a company holds stores. We keep each company's name, its people and their roles (Owner, Admin, Member, Viewer or Customer), the stores given to each Customer, and, for each person, which company is the first they created (the free one).
+* Companies: an account belongs to companies, and a company holds stores. We keep each company's name, its people and their roles (Owner, Admin, Member, Viewer or Customer), the stores given to each Customer, and, for each person, which company is the first they created (only that company can start a free trial).
 
 * Invitations: when someone in a company invites you, we keep your email address, the role offered, who invited you and when, and email you the invitation. You don't need an account to receive one.
 
@@ -28,6 +28,8 @@ Your Pirkoo account
 * Product pictures: a store's order, customer, product, category and coupon pages in the app show its products' thumbnail images from the address the store gives for them (usually the store's own website or its image service). Your browser loads them from there over https, so that site receives your IP address and browser details, as when you visit the store, but not the address of the app page. No other page of the app loads anything from outside app.pirkoo.com.
 
 * Usage records: we record how you use the app (logins, stores connected, disconnected and removed, scans asked for, refused and finished, dashboards viewed, and changes to a company's plan), linked to your account and company, to improve Pirkoo. They hold the app's own numbers for the account, company and store, the action and its time; never your IP address, browser, email address or store data. We keep them 13 months, then only monthly totals without any link to you. We use no analytics cookies or third-party analytics.
+
+* Account activity log: who in your company invited, removed or changed people, connected, disconnected or removed stores, changed the plan, the white label or the domain, with their email address and the time. Owners and Admins see it in Settings → Activity. Kept 12 months.
 
 Companies' own domains
 ----------------------
@@ -74,7 +76,7 @@ Your audit history. For each completed scan we keep: the health score and risk l
 
 Your store's profile. We keep the latest business context of each store (not the analysis, the store data, the checkout profile or any sales amount), replaced by each scan. We use it as totals across stores, for example how many stores per country, size or checkout type, to understand which stores use Pirkoo, and to support your store when you contact us.
 
-Who sees a store. Only the people in a company holding the store, on app.pirkoo.com. Scan results and their history are kept per store address: if two companies hold the same store (for example an agency and the shop owner), each sees them, including the scans started after the store was connected to the other company. The store's records, WordPress inventory and monitoring (below) are kept per company: only the company the store is connected to receives new ones; a company holding it without a connection keeps what it had until it removes the store.
+Who sees a store. Only the people in a company holding the store, on app.pirkoo.com. Scan results and their history are kept per store address, and a company sees only the scans run while the store was connected to it: if two companies hold the same store (for example an agency and the shop owner), neither sees the scans run while the store was connected to the other. The store's records, WordPress inventory and monitoring (below) are kept per company: only the company the store is connected to receives new ones; a company holding it without a connection keeps what it had until it removes the store.
 
 Store records
 -------------
@@ -91,7 +93,7 @@ From Pirkoo 0.4, so the people in the company a store is connected to can see it
 
 For the shoppers' data in these records, the store is the data controller and we process it on the store's behalf, under the store's instructions, only to show it to the people in the store's company on app.pirkoo.com: we don't contact shoppers, combine their data across stores, use it for our statistics or share it with anyone but the providers below. Stores that need a data processing agreement can ask for one at privacy@pirkoo.com. Shoppers with a request about their data should contact the store; we help the store answer it.
 
-We delete orders and their refunds 12 months after the order was placed. Customers, products and coupons stay in our copy until the store is removed from the company or the company is deleted, which deletes all of the store's records; one deleted on the store afterwards isn't removed from our copy by itself. Disconnecting a store stops the daily copy and keeps what was copied until then.
+We delete orders and their refunds 12 months after the order was placed. Customers, products and coupons stay in our copy until the store is removed from the company or the company is deleted, which deletes all of the store's records; one deleted on the store afterwards isn't removed from our copy by itself. Disconnecting a store stops the daily copy and keeps what was copied until then, but what identifies its shoppers (names, email addresses, phone numbers, companies and addresses, and the Customers page) is hidden from everyone in the company at once, and shown again if the company connects the store again. From 1 January 2027, if the store isn't connected to the company again within 30 days, we delete what identifies its shoppers: its customer records, and the names, contact details, addresses, notes and custom fields of its orders; the orders' amounts stay for the reports.
 
 WordPress management and monitoring
 -----------------------------------
@@ -118,12 +120,12 @@ When a company sets up content slots for a store or lets its people edit the sto
 When a company's access is paused
 ---------------------------------
 
-A company holds stores only with a plan or during its free trial. When a company's plan ends or it holds more stores than its plan allows, it's paused until it removes stores or buys a larger plan: its people still see its dashboards, records and history, but for its stores we stop the scans, the daily copy of records and of the inventory, updates from the app, and the uptime, performance and broken-link checks (the inventory is still refreshed when someone opens the Plugins, Themes, Core, Vulnerabilities or PHP issues pages). Nothing is deleted because of it, except after a trial that ended without a card or was cancelled before its first payment: if no plan is bought within 30 days of the pause, the company's stores and all their data are deleted, as when a store is removed, and its Owners are emailed at least 7 days before; the retention periods below keep running, so orders still leave our copy 12 months after they were placed, and scan results 12 months after each scan.
+A company holds stores only with a plan or during its free trial. When a company's plan ends or it holds more stores than its plan allows, it's paused until it removes stores or buys a larger plan: its people still see its dashboards, records and history, but for its stores we stop the scans, the daily copy of records and of the inventory, updates from the app, and the uptime, performance and broken-link checks (the inventory is still refreshed when someone opens the Plugins, Themes, Core, Vulnerabilities or PHP issues pages). Nothing is deleted because of it, except after a trial that ended without a card or was cancelled before its first payment: if no plan is bought within 30 days of the pause, the company's stores and all their data are deleted, as when a store is removed, and its Owners are emailed at least 7 days before. From 1 January 2027, the same applies 90 days after a paid plan ends (cancelled, or unpaid after the payment retries); the retention periods below keep running, so orders still leave our copy 12 months after they were placed, and scan results 12 months after each scan.
 
 Disconnecting, removing and deleting
 ------------------------------------
 
-* Disconnecting a store (in the app or from its Plugins screen) ends its connection: scans, the daily copies, updates and monitoring stop. Its results, records and history stay in the company. When a store is disconnected from its Plugins screen, the company's Owners and Admins get an email.
+* Disconnecting a store (in the app or from its Plugins screen) ends its connection: scans, the daily copies, updates and monitoring stop. Its results, records and history stay in the company, with its shoppers hidden as described above. When a store is disconnected from its Plugins screen, the company's Owners and Admins get an email.
 
 * Removing a store from a company deletes it from that company with its records, inventory, update log and monitoring data. When no other company holds the store, its scan results, history, analyses and profile are deleted from our systems too; when another company holds it, they stay for that company.
 
@@ -139,7 +141,7 @@ When an Owner buys a plan, the payment page is Stripe's. Link, a Stripe company 
 Emails we send
 --------------
 
-The app sends only these emails, each in the recipient's language: login codes; invitations to a company; to a company's Owners and Admins, a notice when a store is disconnected from its Plugins screen, when a store stops answering the uptime checks and when it's back. We send no marketing email.
+The app sends only these emails, each in the recipient's language: login codes; invitations to a company; to a company's Owners and Admins, a notice when a store is disconnected from its Plugins screen, when a store stops answering the uptime checks and when it's back; and, while the company has a plan, a security alert when a store's WordPress, a plugin or a theme has a new known vulnerability rated High or Critical, and on Mondays a summary of the stores with known vulnerabilities or updates waiting. Each person can turn the security alert and the summary off in the app (Email alerts in the account menu) or with the link in each of them. If a connected store stops working with Pirkoo for two days (its scans or data copy fail), its company's Owners and Admins get an email, and another when it works again. About your company's plan: when a payment fails, 3 days before a free trial ends, when a trial is paused (with the date its stores would be deleted), when a plan stays unpaid and when a plan ends, its Owners get an email. We send no marketing email.
 
 Legal basis (Art. 6 GDPR), by purpose
 -------------------------------------
@@ -165,10 +167,17 @@ When you email us
 
 We keep your messages and contact details to answer you and, if you become a client, to do the work. Legal basis: taking steps at your request or performing a contract (Art. 6(1)(b)), or our legitimate interest in answering enquiries (Art. 6(1)(f)).
 
+Agencies we contact
+-------------------
+
+We sometimes email agencies that may find Pirkoo useful, using a work email address the agency publishes for business contact, only where the law of the agency's country allows it. We keep the person's name, role, work email, where we found it and the dates we wrote, on the basis of our legitimate interest in telling businesses about Pirkoo (Art. 6(1)(f)). We delete them 6 months after our last email if there's no reply. You can object at any time by replying or by emailing privacy@pirkoo.com; we then stop and keep only your email address on a do-not-contact list so we don't write again.
+
 Who processes data for us
 -------------------------
 
 * Fly.io: hosts app.pirkoo.com, pirkoo.com, Pirkoo's API and our scanner, with their databases and logs, on servers in Amsterdam, Netherlands.
+
+* Tigris Data: stores the off-site backup of the app's database (through Fly.io).
 
 * Cloudflare: DNS for pirkoo.com and network protection for the website pirkoo.com (not for the app).
 
@@ -195,7 +204,7 @@ These periods are applied automatically by our software:
 
 * Stores in a company, with their connection secret and latest details: until they're removed or the company is deleted. A request waiting for a store in relay mode is held in memory only, for at most a few minutes.
 
-* Store records: orders and refunds, 12 months after the order was placed; customers, products and coupons, until the store is removed from the company or the company is deleted, which deletes all of the store's records.
+* Store records: orders and refunds, 12 months after the order was placed; customers, products and coupons, until the store is removed from the company or the company is deleted, which deletes all of the store's records. From 1 January 2027: what identifies a disconnected store's shoppers, 30 days after the disconnection unless it's connected to the company again; a company's stores, 90 days after its paid plan ended unless it buys a plan.
 
 * WordPress inventory and update log: while the store is in the company. Uptime checks: 30 days; uptime incidents: 12 months after they ended. Performance tests: 12 months. Broken links: the store's last 5 weekly checks. All of them are deleted when the store is removed or its company deleted.
 
@@ -211,6 +220,8 @@ These periods are applied automatically by our software:
 
 * Usage records: 13 months, then monthly totals only.
 
+* Account activity log: 12 months.
+
 * Google Analytics: visit data from pirkoo.com, collected with your consent, is kept for 14 months, then deleted automatically by Google Analytics. Your consent choice stays in your browser until you change it or clear your browser's storage.
 
 * On your store's server: the plugin's daily shop totals, 35 days; its settings and those totals, until you uninstall the plugin.
@@ -220,6 +231,8 @@ Other copies:
 * Our mailboxes hold the emails you send us. They have no automatic deletion: we keep these messages for as long as we need them to deal with your request and any follow-up, and longer only where the law requires it.
 
 * Database snapshots: our hosting provider takes daily snapshots of our databases, plus one before some updates, and deletes each after 5 days. Data we've deleted can remain in a snapshot until it expires. We use snapshots only to restore our service, and if we restore one, we delete again anything that had already been deleted.
+
+* Off-site backup: a continuous, encrypted copy of the app's database in a storage bucket at Tigris (provided through Fly.io), kept for 7 days. Data we've deleted can remain in it until then; we use it only to restore our service.
 
 * Logs: our service logs record store addresses and technical identifiers, not scan contents, email addresses, login codes or login links. Our hosting provider keeps them for about 7 days.
 
