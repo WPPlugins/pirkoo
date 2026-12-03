@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Pirkoo
  * Description:       Manage, monitor and report on all your WooCommerce stores from one dashboard, with your team.
- * Version:           0.12.0
+ * Version:           0.13.0
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
@@ -21,7 +21,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'PIRKOO_VERSION', '0.12.0' );
+define( 'PIRKOO_VERSION', '0.13.0' );
 define( 'PIRKOO_FILE', __FILE__ );
 define( 'PIRKOO_OPTION', 'pirkoo' );
 define( 'PIRKOO_LOCK', 'pirkoo_scan_lock' );
@@ -40,6 +40,7 @@ require_once __DIR__ . '/includes/manage.php';
 require_once __DIR__ . '/includes/content.php';
 require_once __DIR__ . '/includes/menus.php';
 require_once __DIR__ . '/includes/orders.php';
+require_once __DIR__ . '/includes/backup.php';
 require_once __DIR__ . '/includes/business.php';
 require_once __DIR__ . '/includes/funnel.php';
 require_once __DIR__ . '/includes/metrics.php';
