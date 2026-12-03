@@ -4,7 +4,7 @@ Tags: woocommerce, multi-store, monitoring, reports, uptime
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.15.0
+Stable tag: 0.16.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -115,7 +115,7 @@ Once connected, app.pirkoo.com sends requests signed with a secret shared only w
 
 * **Scans** (once a day at night in your store's timezone, and when you ask): store settings and versions, database and server figures, background task health, site and security checks, order and sales counts for the last 30 days, and a profile of one checkout page load (nothing is ordered). Never customers' details, option contents, task arguments or payment settings.
 * **WordPress management** (once a day, and when you open those pages): WordPress's version and each installed plugin and theme with their updates, and the PHP errors of the last 7 days, with emails, IP addresses and links removed. A plugin or theme update runs only when an Owner or Admin clicks Update; WordPress itself is never updated from Pirkoo. From 0.6, an Owner or Admin can also install and activate one of the WordPress.org plugins Pirkoo recommends (only those): the plugin downloads it from WordPress.org (`https://api.wordpress.org/plugins/info/` and `https://downloads.wordpress.org/`), as Plugins → Add New does.
-* **Store records** (the last 12 months when you connect, then what changed, daily): orders with the customer's billing and shipping names, email, phone, company and addresses, the order's notes, the note written at checkout and its custom fields; registered customers; products, variations, categories and coupons. Never IP addresses, browser details, payment details or custom fields whose names suggest secrets. Pirkoo processes this data on your behalf and keeps orders 12 months; ask privacy@pirkoo.com for a data processing agreement.
+* **Store records** (the last 12 months when you connect, then what changed, daily): orders with the customer's billing and shipping names, email, phone, company and addresses, the order's notes, the note written at checkout and its custom fields; registered customers; products, variations, categories and coupons. Never IP addresses, browser details, payment details or custom fields whose names suggest secrets. Pirkoo processes this data on your behalf and keeps orders 12 months; ask privacy@pirkoo.com for a data processing agreement. From 0.16, app.pirkoo.com also asks for one order or registered customer, as the daily copy sends it, when someone opens its page in Pirkoo, and no longer keeps the phone numbers, street addresses, notes and custom fields it reads that way.
 
 **White label** (from 0.7): app.pirkoo.com also sends the name, description, author, author address and logo address your company set for the plugin, or that it should be hidden, and the plugin shows itself that way on the Plugins screen and Dashboard → Updates. From 0.8, when your company uses the app on its own domain, it also sends that domain's address, and the plugin's Open link on the Plugins screen points there. Nothing is sent back. Disconnecting removes it.
 
@@ -178,6 +178,9 @@ The Connect and Disconnect links are built with WordPress's own admin address (`
 Pirkoo is made by tvarkom (MB TVARKOM SOFTWARE, Lithuania), which builds diagnostic tools for WooCommerce stores. Contact: support@pirkoo.com.
 
 == Changelog ==
+
+= 0.16.0 =
+* Less shopper data kept in Pirkoo: app.pirkoo.com no longer keeps shoppers' phone numbers, street addresses, checkout notes, order notes or order custom fields. The order and customer pages read them from your store when they open, through a new signed request for that one order or customer.
 
 = 0.15.0 =
 * File backups: each backup also holds the site's files (wp-content, wp-config.php and .htaccess), encrypted on the store with its own key. Only files that changed are uploaded again.
